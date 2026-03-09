@@ -1,0 +1,22 @@
+# Sensitive files — never upload these
+api_keys.txt
+cookies.txt
+login.py
+accounts.db
+
+# Environment variables
+.env
+
+# Scraped data — too large and personal for GitHub
+scraped_data.json
+scraped_posts.json
+analysis_results.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+env/
